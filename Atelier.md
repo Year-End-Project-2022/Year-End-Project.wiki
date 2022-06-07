@@ -7,8 +7,8 @@ Existant :
 - objectif (text)
 - publique
 - Niveau
-  front :
-- template sur site vitrine
+- Front :
+  - template sur site vitrine
 
 
 Page admin:
