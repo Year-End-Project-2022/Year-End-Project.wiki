@@ -1,7 +1,3 @@
----
-tags: epitech, projet libre, 2022, preMSC, siteLabouest
----
-
 # django labouest
 
 l'idée et de crée de nouvelle fonctionnaliter pour le site du labouest un FabLab assosiatif a la roche sur yon
@@ -30,3 +26,5 @@ possibiliter d'ajout :
 - page d'espace pour les addérents
     - compétence
     - centre d'intéret,...
+- api gestion du parque machine
+- api pour lecteur carte pour machine
