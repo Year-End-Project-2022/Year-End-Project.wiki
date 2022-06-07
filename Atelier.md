@@ -1,3 +1,16 @@
+
+Existant :
+- Titre
+- Thème
+- Image
+- Miniature
+- objectif (text)
+- publique
+- Niveau
+  front :
+- template sur site vitrine
+
+
 Page admin:
 - possibilité de trier les ateliers
 - nombre minimum d'inscrit "notification" si nombre atteint
