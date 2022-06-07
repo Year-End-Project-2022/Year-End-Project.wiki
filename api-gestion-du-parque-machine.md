@@ -1,1 +1,1 @@
-api gestion du parque machine
+API pour gérer les crédit de l'utilisateur lors de l'utilisation des machines
