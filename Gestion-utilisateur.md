@@ -14,8 +14,7 @@ info:
 - github?
 
 ## Dashbord
-page profil utilisateur
-
+page profil utilisateur:
 - nombre de crédit
 - date d'adhésion
 - historique machine
@@ -30,3 +29,12 @@ liste compétance gére admin ou ajout manuel par l'utilisateur
 
 - liste des ateliers dispo et possibiliter de t'inscrire au atelier
 - liste des ateliers réaliser
+
+## carte de profil
+export pdf des info utilisateur:
+- nom
+- compétance
+- date d'adhésion
+- photo
+- discord?
+- phrase signature?
