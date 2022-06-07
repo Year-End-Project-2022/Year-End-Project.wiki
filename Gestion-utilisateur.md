@@ -1,9 +1,9 @@
-##Page de connexion
+## Page de connexion
 
-##Page d'inscription
+## Page d'inscription
 
-##Dashbord
+## Dashbord
 
-##Page de compétance
+## Page de compétance
 
-##Page gestion atelier
+## Page gestion atelier
