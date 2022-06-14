@@ -14,7 +14,11 @@ info:
 - github?
 
 ## Dashbord
-page profil utilisateur:
+header site une fois connecter
+- photo de profil
+- nombre de crédit
+
+## page profil utilisateur
 - nombre de crédit
 - date d'adhésion
 - historique machine
