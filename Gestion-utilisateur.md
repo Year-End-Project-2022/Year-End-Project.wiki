@@ -29,6 +29,7 @@ liste compétance (préenregistrer) système d'étoile
 
 liste compétance gére admin ou ajout manuel par l'utilisateur
 
+
 ## Page gestion atelier
 
 - liste des ateliers dispo et possibiliter de t'inscrire au atelier
