@@ -1,7 +1,7 @@
 ### description:
 
 page fiche outils accesible par utilisateur.
-Info: nom, desciption photo, list utilsation, possibilité d'ajouter une utilisation (cf formulaire utilisation), liens de d'achat?, temps  example d'utilaisation.
+Info: nom, desciption photo, list utilsation, possibilité d'ajouter une utilisation (cf formulaire utilisation), liens de d'achat?, temps  example d'utilisation.
 
 gestion par admin de la liste des outils
 
